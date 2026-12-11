@@ -298,7 +298,9 @@ function PlanModeControl(props: PluginComposerItemProps) {
     return () => clearTimeout(timer);
   }, [composer, lookup]);
 
-  if (composer.agent.provider !== "pi" || !isAgent || available !== true) {
+  // 只在「确认这个会话没有 plan 命令」时隐藏。还没拿到 agent id 时无法检查，先照常显示，
+  // 真正发命令前（finish）会再查一次，缺扩展就什么也不发。
+  if (composer.agent.provider !== "pi" || !isAgent || available === false) {
     // 新建 / 草稿 composer 还没有 pi 会话，投递不了命令（详见 index.server.ts），
     // 暂不显示开关，免得给一个选了不生效的控件。
     return null;
