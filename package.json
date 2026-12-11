@@ -1,0 +1,33 @@
+{
+  "name": "paseo-pi-plan-mode",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Paseo plugin: a Plan mode switch in the composer for pi agents.",
+  "license": "MIT",
+  "keywords": [
+    "paseo",
+    "paseo-plugin",
+    "pi",
+    "plan-mode"
+  ],
+  "files": [
+    "paseo-plugin.json",
+    "README.md",
+    "LICENSE",
+    "index.client.tsx",
+    "index.server.ts",
+    "shared/"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@getpaseo/plugin": "0.20.2",
+    "@types/node": "^22.20.7",
+    "@types/react": "~19.2.0",
+    "react": "19.1.0",
+    "react-native": "0.81.5",
+    "typescript": "^5.9.3",
+    "zod": "4.4.3"
+  }
+}

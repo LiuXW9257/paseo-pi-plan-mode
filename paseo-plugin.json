@@ -1,0 +1,9 @@
+{
+  "id": "pi-plan-mode",
+  "name": "Pi Plan Mode",
+  "description": "A Plan mode switch in the composer for pi agents: flips the pi session into read-only planning and back.",
+  "media": [],
+  "requirements": {
+    "paseo": ">=0.20.2"
+  }
+}
